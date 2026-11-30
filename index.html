@@ -2,41 +2,25 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Stockwise | Login</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="login-page">
-  <main class="login-layout">
-    <section class="login-intro">
-      <p class="eyebrow">INVENTORY MANAGEMENT SYSTEM</p>
-      <h1>Stockwise</h1>
-      <p class="intro-copy">A simple space to organize products, monitor stock, and keep your store moving.</p>
-      <ul class="intro-list">
-        <li>Organized product records</li>
-        <li>Stock monitoring at a glance</li>
-        <li>Simple inventory workflow</li>
-      </ul>
-      <p class="intro-footer">Inventory made clearer.</p>
-    </section>
+<body>
+  <div class="login-box">
+    <h1>Stockwise</h1>
+    <p>Inventory Management System</p>
 
-    <section class="login-card">
-      <div class="brand-mark">S</div>
-      <p class="eyebrow">WELCOME BACK</p>
-      <h2>Sign in to Stockwise</h2>
-      <p class="muted">Enter your account details to continue.</p>
+    <form action="dashboard.html" method="get">
+      <label for="username">Username</label>
+      <input type="text" id="username" name="username" required>
 
-      <form action="dashboard.html" method="get">
-        <label for="username">Username</label>
-        <input type="text" id="username" name="username" placeholder="Enter username" required>
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required>
 
-        <label for="password">Password</label>
-        <input type="password" id="password" name="password" placeholder="Enter password" required>
+      <button type="submit">Login</button>
+    </form>
 
-        <button class="primary-button" type="submit">Login to Dashboard</button>
-      </form>
-      <p class="demo-note">Demo interface · No real account authentication</p>
-    </section>
-  </main>
+    <p class="note">Demo only. This form does not check real accounts.</p>
+  </div>
 </body>
 </html>
