@@ -1,24 +1,28 @@
-# Stockwise Inventory Management System (Final Exam Project)
+# Stockwise Inventory Management System
 
-A student project demonstrating the required **Login → Dashboard → Logout** flow using HTML and CSS.
+A simple HTML and CSS project for the Login, Dashboard, and Logout activity.
 
 ## Files
-- `index.html` — login page with a form
-- `dashboard.html` — inventory overview, sample product table, stock alerts, and activity list
-- `style.css` — shared styling and responsive layout
+- index.html: Login page and HTML form.
+- dashboard.html: Dashboard, product table, and lists.
+- style.css: Styles used by both pages.
 
-## How to run
-Open `index.html` in a browser. Enter any username and password (the form is a demonstration only) and submit to navigate to `dashboard.html`. Use the Logout link to return to `index.html`.
+## How to open
+1. Download or clone this repository.
+2. Open index.html in a web browser.
+3. Enter any username and password.
+4. Select Login to open the dashboard.
+5. Select Logout to return to the login page.
 
-## Exam topics demonstrated
-- HTML Lists: unordered lists in the login intro and stock/activity lists
-- Hyperlinks: sidebar navigation, dashboard links, logout
-- HTML Tables: product records table with headings and rows
-- HTML Forms: username/password form with required fields
-- CSS Syntax and Selectors: element, class, descendant, ID, pseudo-class, universal selectors
-- CSS Colors, Fonts, and Text: backgrounds, color, font-family, font sizes, text styles
-- CSS Box Model: margin, padding, borders, sizing
-- CSS Positioning and Layouts: fixed sidebar, positioned decoration, Flexbox, Grid, responsive media queries
+## HTML and CSS topics
+- Forms: label, input, form, and button.
+- Hyperlinks: links between pages and sections.
+- Lists: unordered list and ordered list.
+- Tables: table, tr, th, and td.
+- CSS selectors: element, class, and descendant selectors.
+- Text and colors: font-family, color, and background-color.
+- Box model: margin, padding, and border.
+- Positioning: fixed sidebar and margin-left content.
 
 ## Important
-This is a functional-looking front-end demonstration. It does **not** authenticate credentials, save data, or use JavaScript/backend logic.
+This is a front-end demonstration. The form does not verify passwords or create real accounts. The dashboard uses sample data.
