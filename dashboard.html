@@ -2,77 +2,159 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Stockwise | Dashboard</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <div class="sidebar">
-    <h2>Stockwise</h2>
-    <a href="dashboard.html">Dashboard</a>
-    <a href="#products">Products</a>
-    <a href="#alerts">Stock Alerts</a>
-    <a href="#activity">Recent Activity</a>
-    <a href="index.html">Logout</a>
-  </div>
+<body class="dashboard-page">
+  <aside class="sidebar">
+    <a class="brand sidebar-brand" href="dashboard.html">
+      <span class="brand-icon">S</span>
+      <span>stockwise</span>
+    </a>
 
-  <div class="main-content">
-    <h1>Inventory Dashboard</h1>
-    <p>Welcome, Admin!</p>
+    <p class="nav-label">WORKSPACE</p>
+    <nav>
+      <a class="nav-link active" href="dashboard.html"><span class="nav-icon">▦</span> Dashboard</a>
+      <a class="nav-link" href="#products"><span class="nav-icon">□</span> Products</a>
+      <a class="nav-link" href="#alerts"><span class="nav-icon">!</span> Stock alerts</a>
+      <a class="nav-link" href="#activity"><span class="nav-icon">↗</span> Activity</a>
+    </nav>
 
-    <h2>Overview</h2>
-    <div class="box">
-      <p>Total Products: <strong>128</strong></p>
-      <p>Available Stocks: <strong>864</strong></p>
-      <p>Low Stock: <strong>8</strong></p>
-      <p>Out of Stock: <strong>3</strong></p>
+    <div class="sidebar-bottom">
+      <div class="profile">
+        <div class="avatar">A</div>
+        <div>
+          <strong>Admin User</strong>
+          <span>Administrator</span>
+        </div>
+      </div>
+      <a class="logout-link" href="index.html">↪ &nbsp; Log out</a>
     </div>
+  </aside>
 
-    <h2 id="products">Product Records</h2>
-    <table>
-      <tr>
-        <th>Product</th>
-        <th>Category</th>
-        <th>Stock</th>
-        <th>Status</th>
-      </tr>
-      <tr>
-        <td>Wireless Mouse</td>
-        <td>Accessories</td>
-        <td>42</td>
-        <td>In Stock</td>
-      </tr>
-      <tr>
-        <td>USB Keyboard</td>
-        <td>Accessories</td>
-        <td>18</td>
-        <td>In Stock</td>
-      </tr>
-      <tr>
-        <td>HDMI Cable</td>
-        <td>Cables</td>
-        <td>6</td>
-        <td>Low Stock</td>
-      </tr>
-      <tr>
-        <td>Webcam HD</td>
-        <td>Electronics</td>
-        <td>0</td>
-        <td>Out of Stock</td>
-      </tr>
-    </table>
+  <main class="main-content">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">OVERVIEW</p>
+        <h1>Dashboard</h1>
+      </div>
+      <div class="topbar-date">MONDAY, NOVEMBER 30, 2026</div>
+    </header>
 
-    <h2 id="alerts">Stock Alerts</h2>
-    <ul>
-      <li>HDMI Cable has only 6 units left.</li>
-      <li>Webcam HD is out of stock.</li>
-    </ul>
+    <section class="welcome-row">
+      <div>
+        <h2>Good day, Admin <span>✦</span></h2>
+        <p class="muted">Here’s what’s happening with your inventory today.</p>
+      </div>
+      <a class="primary-link" href="#products">View products <span>→</span></a>
+    </section>
 
-    <h2 id="activity">Recent Activity</h2>
-    <ol>
-      <li>New stock received: Flash Drive.</li>
-      <li>Product updated: Wireless Mouse.</li>
-      <li>Low stock warning: HDMI Cable.</li>
-    </ol>
-  </div>
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-top"><span>Total products</span><span class="stat-icon blue">▦</span></div>
+        <p class="stat-number">128</p>
+        <p class="stat-foot">Products in your catalog</p>
+      </div>
+      <div class="stat-card">
+        <div class="stat-top"><span>Available stocks</span><span class="stat-icon green">✓</span></div>
+        <p class="stat-number">864</p>
+        <p class="stat-foot">Units currently available</p>
+      </div>
+      <div class="stat-card">
+        <div class="stat-top"><span>Low stock items</span><span class="stat-icon orange">!</span></div>
+        <p class="stat-number">08</p>
+        <p class="stat-foot">Items need your attention</p>
+      </div>
+      <div class="stat-card">
+        <div class="stat-top"><span>Out of stock</span><span class="stat-icon red">×</span></div>
+        <p class="stat-number">03</p>
+        <p class="stat-foot">Items currently unavailable</p>
+      </div>
+    </section>
+
+    <section class="content-grid">
+      <div class="panel product-panel" id="products">
+        <div class="panel-heading">
+          <div>
+            <h2>Product inventory</h2>
+            <p class="muted">A quick look at your recent products.</p>
+          </div>
+          <span class="small-tag">4 SAMPLE ITEMS</span>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>PRODUCT</th>
+                <th>CATEGORY</th>
+                <th>STOCK</th>
+                <th>STATUS</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Wireless Mouse</strong><span class="product-code">PRD-001</span></td>
+                <td>Accessories</td>
+                <td>42 units</td>
+                <td><span class="status in-stock">In stock</span></td>
+              </tr>
+              <tr>
+                <td><strong>USB Keyboard</strong><span class="product-code">PRD-002</span></td>
+                <td>Accessories</td>
+                <td>18 units</td>
+                <td><span class="status in-stock">In stock</span></td>
+              </tr>
+              <tr>
+                <td><strong>HDMI Cable</strong><span class="product-code">PRD-003</span></td>
+                <td>Cables</td>
+                <td>6 units</td>
+                <td><span class="status low-stock">Low stock</span></td>
+              </tr>
+              <tr>
+                <td><strong>Webcam HD</strong><span class="product-code">PRD-004</span></td>
+                <td>Electronics</td>
+                <td>0 units</td>
+                <td><span class="status out-stock">Out of stock</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="side-panels">
+        <section class="panel alert-panel" id="alerts">
+          <div class="panel-heading">
+            <div>
+              <h2>Stock alerts</h2>
+              <p class="muted">Items that need attention.</p>
+            </div>
+            <span class="alert-count">2</span>
+          </div>
+          <ul class="alert-list">
+            <li><span class="alert-dot orange-dot"></span><span><strong>HDMI Cable</strong><small>Only 6 units remaining</small></span></li>
+            <li><span class="alert-dot red-dot"></span><span><strong>Webcam HD</strong><small>Currently out of stock</small></span></li>
+          </ul>
+        </section>
+
+        <section class="panel activity-panel" id="activity">
+          <div class="panel-heading">
+            <div>
+              <h2>Recent activity</h2>
+              <p class="muted">Latest inventory updates.</p>
+            </div>
+          </div>
+          <ol class="activity-list">
+            <li><span class="activity-mark green-mark">+</span><span><strong>New stock received</strong><small>Flash Drive · Today</small></span></li>
+            <li><span class="activity-mark blue-mark">↻</span><span><strong>Product updated</strong><small>Wireless Mouse · Today</small></span></li>
+            <li><span class="activity-mark orange-mark">!</span><span><strong>Low stock warning</strong><small>HDMI Cable · Yesterday</small></span></li>
+          </ol>
+        </section>
+      </div>
+    </section>
+
+    <footer class="page-footer">Stockwise Inventory Management System <span>Dashboard preview · Sample data</span></footer>
+  </main>
 </body>
 </html>
