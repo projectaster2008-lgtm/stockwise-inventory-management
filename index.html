@@ -3,46 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Stockwise | Sign In</title>
+  <title>Stockwise | Login</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="login-page">
-  <main class="login-layout">
-    <section class="login-intro">
-      <div class="brand">
-        <span class="brand-icon">S</span>
-        <span>stockwise</span>
-      </div>
 
-      <div class="intro-content">
-        <p class="eyebrow">INVENTORY MANAGEMENT</p>
-        <h1>Know your stock.<br>Stay in control.</h1>
-        <p class="intro-text">A simple workspace to monitor products, keep track of stock levels, and stay on top of daily operations.</p>
-      </div>
+  <div class="login-container">
 
-      <p class="intro-footer">STOCK MANAGEMENT, MADE CLEAR.</p>
-    </section>
+    <div class="login-intro">
+      <h1>Stockwise</h1>
+      <h2>Inventory Management System</h2>
+      <p>Manage products and monitor your available stocks in one place.</p>
+    </div>
 
-    <section class="login-panel">
-      <div class="login-card">
-        <p class="eyebrow">WELCOME BACK</p>
-        <h2>Sign in to Stockwise</h2>
-        <p class="muted">Enter your details to open your dashboard.</p>
+    <div class="login-form-container">
+      <div class="login-box">
+        <h2>Login</h2>
+        <p>Enter your account details.</p>
 
         <form action="dashboard.html" method="get">
           <label for="username">Username</label>
-          <input type="text" id="username" name="username" placeholder="Enter your username" required>
+          <input type="text" id="username" name="username" placeholder="Enter username" required>
 
           <label for="password">Password</label>
-          <input type="password" id="password" name="password" placeholder="Enter your password" required>
+          <input type="password" id="password" name="password" placeholder="Enter password" required>
 
-          <button type="submit">Sign in <span>→</span></button>
+          <button type="submit">Login</button>
         </form>
-
-        <p class="demo-note">Demo project · Any non-empty credentials will work.</p>
       </div>
-      <p class="login-copyright">© 2026 Stockwise Inventory System</p>
-    </section>
-  </main>
+    </div>
+
+  </div>
+
 </body>
 </html>
