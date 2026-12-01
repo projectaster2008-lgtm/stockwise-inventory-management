@@ -1,28 +1,26 @@
 # Stockwise Inventory Management System
 
-A simple HTML and CSS project for the Login, Dashboard, and Logout activity.
+A simple inventory management interface built with HTML and CSS.
 
-## Files
-- index.html: Login page and HTML form.
-- dashboard.html: Dashboard, product table, and lists.
-- style.css: Styles used by both pages.
+## Pages
+- **index.html** - Login page with a username and password form.
+- **dashboard.html** - Inventory overview, product table, and stock alerts.
+- **style.css** - Shared page styles.
 
 ## How to open
-1. Download or clone this repository.
-2. Open index.html in a web browser.
-3. Enter any username and password.
-4. Select Login to open the dashboard.
-5. Select Logout to return to the login page.
+1. Open `index.html in a web browser.
+2. Enter a username and password.
+3. Select **Login** to open the dashboard.
+4. Select **Log out** to return to the login page.
 
-## HTML and CSS topics
-- Forms: label, input, form, and button.
-- Hyperlinks: links between pages and sections.
-- Lists: unordered list and ordered list.
-- Tables: table, tr, th, and td.
-- CSS selectors: element, class, and descendant selectors.
-- Text and colors: font-family, color, and background-color.
-- Box model: margin, padding, and border.
-- Positioning: fixed sidebar and margin-left content.
+## HTML and CSS used
+- HTML forms and input fields
+- Hyperlinks and page navigation
+- HTML tables and lists
+- Divs and page sections
+- CSS colors, fonts, margins, and padding
+- Borders and border radius
+- Basic positioning and inline-block layout
 
-## Important
-This is a front-end demonstration. The form does not verify passwords or create real accounts. The dashboard uses sample data.
+## Note
+The login form navigates to the dashboard but does not verify user accounts or passwords. The inventory values are example records.
