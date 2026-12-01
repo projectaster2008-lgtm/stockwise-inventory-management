@@ -8,7 +8,7 @@ A simple inventory management interface built with HTML and CSS.
 - **style.css** - Shared page styles.
 
 ## How to open
-1. Open `index.html in a web browser.
+1. Open `index.html` in a web browser.
 2. Enter a username and password.
 3. Select **Login** to open the dashboard.
 4. Select **Log out** to return to the login page.
