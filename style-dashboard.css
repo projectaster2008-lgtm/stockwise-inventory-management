@@ -1,0 +1,134 @@
+/* GENERAL SETTINGS */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #263b3b;
+  background-color: #f3f6f5;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* DASHBOARD SIDEBAR */
+.sidebar {
+  position: fixed;
+  width: 210px;
+  height: 100vh;
+  padding: 25px 20px;
+  box-sizing: border-box;
+  background-color: #173b3a;
+}
+
+.sidebar h2 {
+  margin-bottom: 40px;
+  color: white;
+}
+
+.sidebar a {
+  display: block;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 5px;
+  color: #d5e3df;
+}
+
+.sidebar a:hover {
+  background-color: #2b5a50;
+  color: white;
+}
+
+/* DASHBOARD CONTENT */
+.main-content {
+  margin-left: 210px;
+  padding: 30px;
+}
+
+.page-header {
+  margin-bottom: 25px;
+}
+
+.page-header h1 {
+  margin-bottom: 5px;
+}
+
+.page-header p {
+  margin-top: 0;
+  color: #71817d;
+}
+
+/* SUMMARY CARDS */
+.summary {
+  margin-bottom: 25px;
+}
+
+.summary-card {
+  display: inline-block;
+  vertical-align: top;
+  width: 22%;
+  margin-right: 1%;
+  padding: 18px;
+  box-sizing: border-box;
+  border: 1px solid #dce5e1;
+  border-radius: 7px;
+  background-color: white;
+}
+
+.summary-card h3 {
+  margin-top: 0;
+  color: #71817d;
+  font-size: 14px;
+}
+
+.summary-card p {
+  margin-bottom: 0;
+  font-size: 27px;
+  font-weight: bold;
+}
+
+/* PRODUCT TABLE AND STOCK ALERTS */
+.content-section {
+  margin-bottom: 22px;
+  padding: 22px;
+  border: 1px solid #dce5e1;
+  border-radius: 7px;
+  background-color: white;
+}
+
+.content-section h2 {
+  margin-top: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th {
+  background-color: #edf3f0;
+}
+
+th, td {
+  padding: 13px;
+  border-bottom: 1px solid #e1e8e4;
+}
+
+.in-stock {
+  color: #258052;
+  font-weight: bold;
+}
+
+.low-stock {
+  color: #c17a24;
+  font-weight: bold;
+}
+
+.out-stock {
+  color: #c34e4e;
+  font-weight: bold;
+}
+
+li {
+  margin-bottom: 10px;
+}
