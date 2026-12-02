@@ -5,7 +5,8 @@ A simple inventory management interface built with HTML and CSS.
 ## Pages
 - **index.html** - Login page with a username and password form.
 - **dashboard.html** - Inventory overview, product table, and stock alerts.
-- **style.css** - Shared page styles.
+- **style-index.css** - Styles for the login page.
+- **style-dashboard.css** - Styles for the dashboard.
 
 ## How to open
 1. Open `index.html` in a web browser.
